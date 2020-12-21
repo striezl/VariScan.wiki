@@ -4,4 +4,4 @@ Enter Transaction code ZVARISCAN. In the selection screen you can specify your s
 
 Output:
 
-![](https://github.com/striezl/VariScan/blob/main/VariScan4.JPG?raw=true)
+![](https://github.com/striezl/VariScan/blob/main/img/VariScan4.JPG?raw=true)
